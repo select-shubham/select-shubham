@@ -6,6 +6,12 @@
 
 </div>
 
+## 👋 My story
+
+I’m a Data Analyst who turns raw data into answers. I built my base in **SQL and Python**, told stories with **Power BI**, investigated real questions through **exploratory analysis**, and I’m now **building and deploying machine learning models**.
+
+`SQL & Python` → `Dashboards` → `Analysis` → `Machine Learning` → `Deployment`
+
 ## 🛠️ Toolbox
 
 <p align="center">
@@ -13,61 +19,33 @@
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
 </p>
 
-## 🚀 Featured work
+## 📊 Chapter 1: Dashboards
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/select-shubham/PowerBi"><img src="https://github.com/select-shubham/PowerBi/raw/HEAD/HR%20Analytics.jpg" width="100%" alt="HR Analytics dashboard showing employee attrition"/></a>
 
-### 📊 [Power BI](https://github.com/select-shubham/PowerBi)
-My Power BI work
+**HR Analytics:** 16% attrition across 1,480 employees, highest in the 26–35 age group.
 
-`Dashboards`
+My [Power BI collection](https://github.com/select-shubham/PowerBi) spans retail, finance, healthcare, HR, customer service, e-commerce and sports: [Bank Loans](https://github.com/select-shubham/PowerBi/blob/HEAD/Bank%20Loan%20Summary.pdf) · [Call Center](https://github.com/select-shubham/PowerBi/blob/HEAD/Call%20center.pdf) · [Pizza Sales](https://github.com/select-shubham/PowerBi/blob/HEAD/Pizza%20Sales%20Dashboard.pdf) · [E-Commerce](https://github.com/select-shubham/PowerBi/blob/HEAD/E-Commerce%20Dashboard.pdf) · [Healthcare](https://github.com/select-shubham/PowerBi/blob/HEAD/Healthcare%20Analytics.pdf)
 
-</td>
-<td width="50%" valign="top">
+## 🔍 Chapter 2: Questions I investigated
 
-### 🗄️ [SQL Journey](https://github.com/select-shubham/SQL)
-Basics to advanced, business scenarios and interview questions
+| Area | Projects ([see all](https://github.com/select-shubham/Project)) |
+|---|---|
+| Business | Swiggy vs Zomato · Quick Commerce · Indian E-commerce · Diwali Sales · Startups |
+| Behaviour and health | Social Media Behaviour · Smartphone Use, Sleep and Stress · Mental Health |
+| Sport and entertainment | Formula 1 Race Strategy · T20 League · Spotify Music |
 
-`SQL`
+**Retail funnel in SQL:** the biggest drop-off was between add-to-cart and purchase. [Read the analysis](https://github.com/select-shubham/sql_assignments)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## 🤖 Chapter 3: Machine learning
 
-### 🤖 [ML Zoomcamp 2026](https://github.com/select-shubham/ml-zoomcamp-2026)
-My machine learning course journey
+- [ML Zoomcamp 2026](https://github.com/select-shubham/ml-zoomcamp-2026): regression, classification and deep learning, plus deployment with Docker, serverless and Kubernetes.
+- [Online shopper purchase intention](https://github.com/select-shubham/ml-zoomcamp-2026/tree/HEAD/midterm-shopping-intention): my midterm project.
+- [Clustering](https://github.com/select-shubham/Machine-learning-AV-): K-Means, hierarchical clustering and silhouette scores.
 
-`Machine Learning`
+## 🧱 The foundations
 
-</td>
-<td width="50%" valign="top">
-
-### 🛒 [Walmart Sales](https://github.com/select-shubham/WALMART-SALES_SQL)
-Walmart sales work in SQL
-
-`SQL`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>📂 Explore more of my work</b></summary>
-<br/>
-
-- [Python Basics](https://github.com/select-shubham/Python-)
-- [Projects](https://github.com/select-shubham/Project)
-- [Machine Learning (Analytics Vidhya)](https://github.com/select-shubham/Machine-learning-AV-)
-- [SQL Assignments](https://github.com/select-shubham/sql_assignments)
-- [SQL Complete Notes](https://github.com/select-shubham/SQL_Complete-notes)
-- [Interview Prep Kit](https://github.com/select-shubham/Interview-Prep-Kit)
-- [Project Datasets](https://github.com/select-shubham/Datasets_of-_my_Projects)
-- [Portfolio](https://github.com/select-shubham/Shubham_Portfolio)
-
-</details>
+[SQL Journey](https://github.com/select-shubham/SQL) · [Walmart Sales SQL](https://github.com/select-shubham/WALMART-SALES_SQL) · [SQL Notes](https://github.com/select-shubham/SQL_Complete-notes) · [Python and Pandas](https://github.com/select-shubham/Python-) · [Interview Prep Kit](https://github.com/select-shubham/Interview-Prep-Kit) · [Datasets](https://github.com/select-shubham/Datasets_of-_my_Projects)
 
 ## 📈 Activity
 
