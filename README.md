@@ -37,6 +37,18 @@ My [Power BI collection](https://github.com/select-shubham/PowerBi) spans retail
 
 **Retail funnel in SQL:** the biggest drop-off was between add-to-cart and purchase. [Read the analysis](https://github.com/select-shubham/sql_assignments)
 
+## 🐍 Python projects
+
+| Project | Explore |
+|---|---|
+| Budget App | [Open](https://github.com/select-shubham/Project/blob/HEAD/Budget%20APP.py) |
+| Formula 1 Race Strategy | [Open](https://github.com/select-shubham/Project/blob/HEAD/Formula%201%20Race%20Strategy%20Analytics.ipynb) |
+| Swiggy vs Zomato | [Open](https://github.com/select-shubham/Project/blob/HEAD/Swiggy%20vs%20Zomato.ipynb) |
+| Indian E-commerce EDA | [Open](https://github.com/select-shubham/Project/blob/HEAD/Indian%20Ecommerce%20EDA%20%28By%20SHUBHAM%29.ipynb) |
+| Spotify Music | [Open](https://github.com/select-shubham/Project/blob/HEAD/Spotify%20music.ipynb) |
+| Diwali Sales | [Open](https://github.com/select-shubham/Project/blob/HEAD/Diwali%20Sales.ipynb) |
+| Company Financial Strength | [Open](https://github.com/select-shubham/Project/blob/HEAD/Financial%20Statements%20of%20Major%20Companies.ipynb) |
+
 ## 🤖 Chapter 3: Machine learning
 
 - [ML Zoomcamp 2026](https://github.com/select-shubham/ml-zoomcamp-2026): regression, classification and deep learning, plus deployment with Docker, serverless and Kubernetes.
