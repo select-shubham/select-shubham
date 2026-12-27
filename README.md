@@ -43,6 +43,14 @@ My [Power BI collection](https://github.com/select-shubham/PowerBi) spans retail
 - [Online shopper purchase intention](https://github.com/select-shubham/ml-zoomcamp-2026/tree/HEAD/midterm-shopping-intention): my midterm project.
 - [Clustering](https://github.com/select-shubham/Machine-learning-AV-): K-Means, hierarchical clustering and silhouette scores.
 
+## ⚡ Highlight reel
+
+<a href="https://github.com/select-shubham/ml-zoomcamp-2026/tree/HEAD/midterm-shopping-intention"><img src="ml.svg" width="100%" alt="Shopper purchase prediction: Random Forest ROC-AUC 0.785, recall 0.702, precision 0.313"/></a>
+
+<a href="https://github.com/select-shubham/Project"><img src="finance.svg" width="100%" alt="Company financial strength analysis"/></a>
+
+<a href="https://github.com/select-shubham/Datasets_of-_my_Projects"><img src="excel.svg" width="100%" alt="Excel datasets I work with"/></a>
+
 ## 🧱 The foundations
 
 [SQL Journey](https://github.com/select-shubham/SQL) · [Walmart Sales SQL](https://github.com/select-shubham/WALMART-SALES_SQL) · [SQL Notes](https://github.com/select-shubham/SQL_Complete-notes) · [Python and Pandas](https://github.com/select-shubham/Python-) · [Interview Prep Kit](https://github.com/select-shubham/Interview-Prep-Kit) · [Datasets](https://github.com/select-shubham/Datasets_of-_my_Projects)
